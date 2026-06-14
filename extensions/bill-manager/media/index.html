@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>账单管理系统 — Claude 风格</title>
+    <!-- Local Inter Fonts -->
+    <link rel="stylesheet" href="./assets/inter.css" />
+    <!-- Combined stylesheet for reset and all dashboard components -->
+    <link rel="stylesheet" href="./assets/style.css" />
+  </head>
+  <body>
+    <!-- Vue Mount Point -->
+    <div id="app"></div>
+
+    <!-- Local builds of core libraries -->
+    <script src="./assets/vue.global.prod.js"></script>
+    <script src="./assets/echarts.min.js"></script>
+
+    <!-- Pre-compiled static data to bypass file:// protocol CORS issues -->
+    <script src="./data/bill-data.js"></script>
+
+    <!-- Application script with logic and components -->
+    <script src="./assets/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,59 @@
+{
+  "name": "bill-manager",
+  "displayName": "Bill Manager",
+  "description": "Open .billbook files and view local bill CSV data in a dashboard.",
+  "version": "0.1.0",
+  "publisher": "local",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/LeoLun/skills.git",
+    "directory": "extensions/bill-manager"
+  },
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onCustomEditor:billManager.billbook",
+    "onCommand:billManager.openBillbook",
+    "onCommand:billManager.refresh"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "billManager.openBillbook",
+        "title": "Bill Manager: Open Billbook"
+      },
+      {
+        "command": "billManager.refresh",
+        "title": "Bill Manager: Refresh"
+      }
+    ],
+    "customEditors": [
+      {
+        "viewType": "billManager.billbook",
+        "displayName": "Billbook Dashboard",
+        "selector": [
+          {
+            "filenamePattern": "*.billbook"
+          }
+        ],
+        "priority": "default"
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "vscode:prepublish": "npm run compile"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/vscode": "^1.90.0",
+    "typescript": "^5.4.5"
+  }
+}

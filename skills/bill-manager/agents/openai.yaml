@@ -1,0 +1,3 @@
+display_name: 账单管理
+short_description: 创建 .billbook 并维护月度账单 CSV。
+default_prompt: 创建或更新账单工作簿，并把账单记录写入对应月份 CSV。

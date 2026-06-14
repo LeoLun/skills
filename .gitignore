@@ -1,0 +1,12 @@
+.DS_Store
+.vscode/
+
+node_modules/
+out/
+*.vsix
+
+/assets/
+/data/
+/*.billbook
+/index.html
+/index.json
